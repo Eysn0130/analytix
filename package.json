@@ -166,7 +166,7 @@
     "micromark-util-symbol": "2.0.1",
     "node-pty": "^1.1.0",
     "openclaw": "file:vendor/openclaw-shim",
-    "papaparse": "5.5.3",
+    "papaparse": "5.7.1",
     "pdfjs-dist": "^5.4.394",
     "pptxgenjs": "4.0.1",
     "proxy-agent": "^6.5.0",
